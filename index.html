@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hexis Health · Lifestyle medicine for founders, executives and physicians</title>
+<meta name="description" content="A physician-led practice that pairs lifestyle medicine with coaching and behavioral science, for people who know what to do and need it done.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1E1915">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&family=Instrument+Serif&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#1E1915;--wh:#26201B;--ink:#F4EEE6;--sub:rgba(244,238,230,.8);--mu:rgba(244,238,230,.62);--ln:rgba(244,238,230,.12);--em:#E98F4C;--emd:#F3A56C;--sage:#9FAE8E;--sand:#D6BE8E;--terra:#C27A5A}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Hanken Grotesk',system-ui,sans-serif;font-weight:400;overflow-x:clip}
+a{color:inherit}
+.w{max-width:1160px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.sec-pad{padding-block:120px}
+@media(max-width:700px){.sec-pad{padding-block:72px}}
+h2{font:400 clamp(36px,5vw,56px)/1.04 'Instrument Serif',Georgia,serif;margin:0;letter-spacing:-.005em}
+h3{margin:0 0 8px;font-size:20px;font-weight:600;line-height:1.3}
+.k{font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);margin:0 0 16px}
+.lede{color:var(--sub);margin:0;font-size:19px;line-height:1.55}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;background:linear-gradient(90deg,#C2622A,#E98F4C);color:#1A0E06}
+.btn:hover{background:#F3A56C}.btn:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+/* nav */
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:22px}
+nav .l{display:flex;align-items:center;gap:28px;font-size:15px}
+nav .l a:not(.btn){text-decoration:none;color:var(--sub)}nav .l a:not(.btn):hover{color:var(--ink)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:19px;font-weight:300;white-space:nowrap}
+.short{display:none}
+@media(max-width:700px){nav .l a:not(.btn){display:none}nav .btn{min-height:40px;padding:0 16px;font-size:14px}.long{display:none}.short{display:inline}}
+
+/* hero */
+.hband{position:relative;overflow:hidden;background:radial-gradient(90% 80% at 75% 0%,#3A2718,#221B16 55%,#1E1915)}
+.hband>.w{position:relative;z-index:1}
+.hfig{position:absolute;z-index:0;pointer-events:none;right:-16vw;bottom:0;width:min(64vw,860px);opacity:.14;filter:none;mix-blend-mode:normal;-webkit-mask-image:linear-gradient(180deg,#000 62%,transparent),linear-gradient(90deg,transparent,#000 28%);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,#000 62%,transparent),linear-gradient(90deg,transparent,#000 28%);mask-composite:intersect}
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:center;min-height:calc(100svh - 84px);padding-block:40px 72px}
+.hero h1{font:400 clamp(52px,7.4vw,96px)/.95 'Instrument Serif',Georgia,serif;letter-spacing:-.01em;margin:0 0 28px}
+.hero h1 span{display:block}
+.hero .lede{max-width:460px;margin-bottom:36px}
+.hphone{justify-self:center;width:min(100%,250px)}
+@media(max-width:860px){.hero{grid-template-columns:1fr;min-height:0;padding-block:32px 64px}.hphone{display:none}.hfig{width:130vw;right:-45vw;opacity:.08}}
+
+/* phones */
+.phone{width:100%;max-width:260px;aspect-ratio:9/19;border-radius:40px;background:#0C0B0A;padding:9px;box-shadow:0 0 0 1px rgba(244,238,230,.14),0 40px 70px -36px rgba(0,0,0,.8)}
+.scr{height:100%;border-radius:32px;color:#F4EEE6;padding:36px 14px 14px;display:flex;flex-direction:column;gap:10px;font-size:12px;overflow:hidden}
+.scr .d{font-size:11px;color:rgba(244,238,230,.6)}
+.scr .h{font:400 27px/1 'Instrument Serif',serif}
+.card{background:rgba(244,238,230,.07);border:1px solid rgba(244,238,230,.1);border-radius:16px;padding:12px;display:grid;gap:8px}
+.ct{font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(244,238,230,.6)}
+.t{display:flex;gap:8px;align-items:center}.t i{width:14px;height:14px;border-radius:50%;border:1.5px solid rgba(244,238,230,.5);flex:none}
+.t.done i{background:#E98F4C;border-color:#E98F4C}.t.done{color:rgba(244,238,230,.5);text-decoration:line-through}
+.sm{line-height:1.4;color:rgba(244,238,230,.86)}.r{display:flex;justify-content:space-between;gap:8px}.mu2{color:rgba(244,238,230,.6)}
+.bar{height:6px;border-radius:3px;background:rgba(244,238,230,.13)}.bar b{display:block;height:100%;border-radius:3px}
+.pill2{white-space:nowrap;padding:2px 9px;border-radius:999px;border:1px solid rgba(244,238,230,.3);color:rgba(244,238,230,.8);font-size:10px}
+.ring{width:96px;height:96px;margin:4px auto;border-radius:50%;background:conic-gradient(var(--sage) 0 78%,rgba(244,238,230,.13) 0);display:grid;place-items:center}
+.ring span{width:78px;height:78px;border-radius:50%;background:#171B17;display:grid;place-items:center;font:400 34px 'Instrument Serif',serif}
+.dots5{display:flex;gap:6px}.dots5 i{width:18px;height:18px;border-radius:50%;border:1.5px solid rgba(244,238,230,.4)}.dots5 i.on{background:var(--sage);border-color:var(--sage)}
+.s-today{background:radial-gradient(120% 45% at 50% 0%,#4A3A22,#13110E 62%)}.s-body{background:radial-gradient(120% 45% at 50% 0%,#4A2C18,#121516 62%)}
+.s-long{background:radial-gradient(120% 45% at 50% 0%,#2E3A2C,#111412 62%)}.s-mind{background:radial-gradient(120% 45% at 50% 0%,#2B3328,#100F10 62%)}
+
+/* app section */
+.band{background:var(--wh);border-block:1px solid var(--ln)}
+.head2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:24px 64px;align-items:end;margin-bottom:56px}
+.head2 h2{max-width:14ch}
+.row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.row figure{margin:0;display:grid;gap:18px;justify-items:center;align-content:start}
+.row figcaption{color:var(--sub);font-size:15px;max-width:260px;text-align:center}.row figcaption b{display:block;color:var(--ink);font-size:17px;margin-bottom:2px}
+.sample{display:block;font-size:13px;color:var(--mu);margin-top:4px}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:32px 40px;margin-top:80px;padding-top:40px;border-top:1px solid var(--ln)}
+.why p{margin:0;color:var(--sub)}
+.navs{display:none;gap:8px;justify-content:center;margin-top:16px}
+.navs button{width:44px;height:44px;border-radius:50%;border:1px solid var(--ln);background:var(--wh);font-size:18px;cursor:pointer;color:var(--ink)}
+@media(max-width:1000px){.row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+ .row{display:grid;grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;gap:20px;padding-bottom:8px;scrollbar-width:none}
+ .row::-webkit-scrollbar{display:none}.row>*{scroll-snap-align:center}.navs{display:flex}}
+
+/* pillars */
+.rel{position:relative;overflow:hidden}.rel>.w{position:relative;z-index:1}
+.fig{position:absolute;pointer-events:none;z-index:0;opacity:.11;filter:none;mix-blend-mode:normal;-webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent);mask-image:radial-gradient(closest-side,#000 55%,transparent)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:40px;margin-top:56px}
+.grid div{border-top:1px solid var(--ln);padding:28px 24px 32px 0}
+.grid b{display:block;font:400 28px/1 'Instrument Serif',serif;color:var(--em);margin-bottom:14px}
+.grid p{margin:0;color:var(--sub)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:28px}
+.steps li{border-top:1px solid var(--ln);padding:24px 0 8px}.steps b{display:block;font:400 28px/1 'Instrument Serif',serif;color:var(--em);margin-bottom:14px}.steps p{margin:0;color:var(--sub)}
+.methods{list-style:none;margin:48px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.methods li{padding:9px 16px;border-radius:999px;border:1px solid var(--ln);font-size:15px;color:var(--sub);background:var(--bg)}
+.spark{display:flex;align-items:flex-end;gap:4px;height:22px}.spark i{flex:1;background:var(--sage);border-radius:2px;opacity:.85}
+.hexis{margin:0 0 20px;font:400 clamp(20px,2.2vw,24px)/1.35 'Instrument Serif',Georgia,serif;color:var(--sub);max-width:520px}
+@media(max-width:1000px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+.who3{margin-top:0}.who3 div{padding-top:24px}
+.burn{margin-top:56px;padding:32px 36px;border-radius:22px;background:rgba(244,238,230,.05);border:1px solid var(--ln);display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:12px 40px;align-items:start}.burn p:last-child{margin:0;font:400 clamp(22px,2.4vw,28px)/1.3 'Instrument Serif',Georgia,serif}
+@media(max-width:700px){.burn{grid-template-columns:1fr;padding:24px}}
+@media(max-width:860px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}}
+
+/* briefs */
+.bc{all:unset;cursor:pointer;display:grid;gap:8px;align-content:start}
+.bc img{display:block;width:100%;height:auto;aspect-ratio:1275/1650;object-fit:cover;background:#fff;border-radius:12px;border:1px solid var(--ln);box-shadow:0 22px 44px -24px rgba(0,0,0,.7);transition:transform .2s}
+.bc:hover img{transform:translateY(-4px)}.bc:focus-visible{outline:2px solid var(--ink);outline-offset:4px;border-radius:12px}
+.bl{font-size:13px;color:var(--mu)}.bt{font:400 23px/1.15 'Instrument Serif',Georgia,serif}
+dialog{padding:0;border:0;border-radius:16px;max-width:min(92vw,820px);max-height:92vh;background:#fff;overflow:auto}
+dialog::backdrop{background:rgba(26,20,16,.7)}dialog img{display:block;width:100%;height:auto}
+#briefs{--wh:#F4EDE4;--ink:#1A1410;--sub:#4A3F36;--mu:#6B5E53;--ln:#E3D8CB;background:#F4EDE4;color:#1A1410;border-color:transparent}
+#briefs .bc img{box-shadow:0 22px 44px -28px rgba(26,20,16,.45)}
+.dlg-x{position:sticky;top:8px;float:right;margin:8px;width:44px;height:44px;border-radius:50%;border:0;background:#1A1410;color:#fff;font-size:24px;cursor:pointer}
+
+/* membership */
+.join{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;gap:20px}
+.join .lede{max-width:560px}
+.quiet{font-size:14px;color:var(--mu);margin:0}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:28px 40px;font-size:14px;color:var(--mu);border-top:1px solid var(--ln)}
+@media(prefers-reduced-motion:reduce){.bc img{transition:none}.row{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="hband"><img class="hfig" src="img/aristotle-light.webp" alt=""><div class="w">
+<nav>
+ <a class="logo" href="#"><svg width="28" height="28" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 L6.7 14" stroke="#5A3A26" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M6.7 14 L6.7 34 L24 44 L41.3 34 L41.3 14 L24 4" stroke="#E98F4C" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none"/></svg>Hexis Health</a>
+ <div class="l"><a href="#who">Who it's for</a><a href="#how">How it works</a><a href="#app">The app</a><a href="#briefs">Evidence</a><a class="btn" href="#join"><span class="long">Book an intro call</span><span class="short">Book a call</span></a></div>
+</nav>
+
+<section class="hero">
+ <div>
+  <p class="k">Lifestyle medicine for founders, executives and physicians</p>
+  <h1><span>Health is a habit</span><span>you build.</span></h1>
+  <p class="lede">You already know what to do. Hexis is a physician-led practice that pairs lifestyle medicine with coaching and behavioral science, so the changes finally stick.</p>
+  <a class="btn" href="#join">Book an intro call</a>
+ </div>
+ <div class="hphone" aria-hidden="true">
+  <div class="phone"><div class="scr s-today">
+   <div class="d">Monday · Day 24</div><div class="h">Today</div>
+   <div class="card"><div class="ct">Do</div><div class="t done"><i></i>Breakfast as planned</div><div class="t done"><i></i>Strength · upper body</div><div class="t"><i></i>Lunch as planned</div><div class="t"><i></i>Walk 10 min after dinner</div></div>
+   <div class="card"><div class="ct">Know</div><div class="sm">Sleep was short two nights running. Lights out by 10:45 tonight.</div></div>
+   <div class="card"><div class="ct">Next</div><div class="sm">Fasting labs · Thursday 8:00</div></div>
+  </div></div>
+ </div>
+</section>
+</div></div>
+
+<section class="rel band" id="who"><div class="w sec-pad">
+ <div class="head2">
+  <div><p class="k">Who it's for</p><h2>For people who know what to do, and need it done.</h2></div>
+  <p class="lede">Knowledge is rarely the problem. Time, pressure and a full calendar are. Hexis turns what you already know into a plan you can carry out, so the changes finally happen.</p>
+ </div>
+ <div class="grid who3">
+  <div><h3>Founders</h3><p>Long days, travel and constant pressure. A plan built around the company, not the other way round.</p></div>
+  <div><h3>Executives</h3><p>Back-to-back calendars. Habits sized to the week you actually have, with someone keeping score.</p></div>
+  <div><h3>Physicians</h3><p>You give this advice every day. Here, someone gives it back to you, and follows up.</p></div>
+ </div>
+ <div class="burn">
+  <p class="k" style="margin:0">Burnout and performance</p>
+  <p>Sleep, movement, food, stress and connection are the levers behind energy, focus and mood. We use them to guard against burnout and keep your best hours sharp, so the work gets your best and so does the rest of your life.</p>
+ </div>
+</div></section>
+<section class="rel" id="how"><div class="w sec-pad">
+ <div class="head2">
+  <div><p class="k">How it works</p><h2>Medicine first, then the coaching that makes it stick.</h2></div>
+  <p class="lede">Your physician sets the priorities from your history and labs. Coaching, motivational interviewing and tools from cognitive behavioral therapy help you carry them out, and the plan is adjusted from what actually happened.</p>
+ </div>
+ <ol class="steps">
+  <li><b>1</b><h3>Intro call</h3><p>What you want to change, and whether Hexis is the right fit.</p></li>
+  <li><b>2</b><h3>Intake and labs</h3><p>A full medical history, baseline labs and a week of how you actually live.</p></li>
+  <li><b>3</b><h3>Your plan</h3><p>Your physician picks where to start and sizes the first change to your real week.</p></li>
+  <li><b>4</b><h3>Regular check-ins</h3><p>Coaching and problem-solving when the plan meets real life, adjusted as you go.</p></li>
+  <li><b>5</b><h3>Re-test</h3><p>Labs and measures repeated every few months to see what has really changed.</p></li>
+ </ol>
+ <ul class="methods" aria-label="Methods we use">
+  <li>Lifestyle medicine</li><li>Health coaching</li><li>Motivational interviewing</li><li>Cognitive behavioral therapy tools</li><li>CBT for insomnia</li><li>Habit design</li><li>Behavioral science</li>
+ </ul>
+</div></section>
+<section class="band" id="app">
+ <div class="w sec-pad">
+  <div class="head2">
+   <div><p class="k">The Hexis app</p><h2>The app supports the work.</h2></div>
+   <p class="lede">Between visits, the Hexis app carries your plan. It opens on what to do today, and what you actually did becomes the record your physician plans from. It is part of your care, not a standalone app. iPhone only for now.</p>
+  </div>
+
+  <div class="row" id="phones" aria-label="App screens">
+   <figure>
+    <div class="phone"><div class="scr s-today">
+     <div class="d">Monday · Day 24</div><div class="h">Today</div>
+     <div class="card"><div class="ct">Do</div><div class="t done"><i></i>Breakfast as planned</div><div class="t done"><i></i>Strength · upper body</div><div class="t"><i></i>Lunch as planned</div><div class="t"><i></i>Walk 10 min after dinner</div></div>
+     <div class="card"><div class="ct">Know</div><div class="sm">Sleep was short two nights running. Lights out by 10:45 tonight.</div></div>
+     <div class="card"><div class="ct">Next</div><div class="sm">Fasting labs · Thursday 8:00</div></div>
+    </div></div>
+    <figcaption><b>Today</b>Your plan for the day, nothing else. Ticks move to "done".</figcaption>
+   </figure>
+   <figure>
+    <div class="phone"><div class="scr s-body">
+     <div class="d">Last 7 days</div><div class="h">Body</div>
+     <div class="card">
+      <div class="r"><span>Sleep</span><span>7h 05m</span></div><div class="bar"><b style="width:88%;background:var(--sage)"></b></div>
+      <div class="r"><span>Protein</span><span>112 g</span></div><div class="bar"><b style="width:80%;background:var(--sage)"></b></div>
+      <div class="r"><span>Steps</span><span>7,900</span></div><div class="bar"><b style="width:66%;background:var(--sand)"></b></div>
+      <div class="r"><span>Vegetables</span><span>4 servings</span></div><div class="bar"><b style="width:52%;background:var(--terra)"></b></div>
+      <div class="r"><span>Exercise</span><span>41 min</span></div><div class="bar"><b style="width:84%;background:var(--sand)"></b></div>
+     </div>
+     <div class="card"><div class="ct">Workout</div><div class="r"><span>Upper body · 5 lifts</span><span class="pill2">All as planned</span></div></div>
+    </div></div>
+    <figcaption><b>Body</b>Seven-day averages against your goals. Log a workout in one tap.</figcaption>
+   </figure>
+   <figure>
+    <div class="phone"><div class="scr s-long">
+     <div class="d">Updated after each test</div><div class="h">Labs</div>
+     <div class="card"><div class="ct">Trended</div>
+      <div class="r"><span>ApoB</span><span class="mu2">lower since intake</span></div><div class="spark"><i style="height:80%"></i><i style="height:70%"></i><i style="height:58%"></i><i style="height:50%"></i></div>
+      <div class="r"><span>A1c</span><span class="mu2">steady</span></div><div class="spark"><i style="height:52%"></i><i style="height:50%"></i><i style="height:51%"></i><i style="height:50%"></i></div>
+      <div class="r"><span>Blood pressure</span><span class="mu2">lower since intake</span></div><div class="spark"><i style="height:74%"></i><i style="height:66%"></i><i style="height:60%"></i><i style="height:58%"></i></div>
+     </div>
+     <div class="card"><div class="ct">Due next</div><div class="r"><span>Lipid panel</span><span class="mu2">in 3 weeks</span></div><div class="r"><span>Blood pressure</span><span class="mu2">this week</span></div><div class="r"><span>VO2 max, tested</span><span class="mu2">next quarter</span></div></div>
+    </div></div>
+    <figcaption><b>Labs</b>Your results over time, and what's due next.<span class="sample">Sample data.</span></figcaption>
+   </figure>
+   <figure>
+    <div class="phone"><div class="scr s-mind">
+     <div class="d">Week 3 skill</div><div class="h">Mind</div>
+     <div class="card"><div class="ct">This week</div><div style="font:400 19px/1.15 'Instrument Serif',serif">Protect the last hour before bed</div></div>
+     <div class="card"><div class="ct">Today's rep</div><div class="sm">If it's 10:15, then the phone goes to the kitchen.</div><div class="t"><i></i>Done</div></div>
+     <div class="card"><div class="ct">Check-in</div><div class="dots5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></div>
+    </div></div>
+    <figcaption><b>Mind</b>One skill a week, practiced as a small daily rep.</figcaption>
+   </figure>
+  </div>
+  <div class="navs" data-for="phones"><button aria-label="Previous screen" data-d="-1">‹</button><button aria-label="Next screen" data-d="1">›</button></div>
+
+  <div class="why">
+   <div><h3>One tap if it went to plan</h3><p>Most days look like the plan. Logging them should take a second, not a form.</p></div>
+   <div><h3>Reads your ring and watch</h3><p>Sleep, steps and heart data come in from Oura and Apple Health on their own.</p></div>
+   <div><h3>Behavioral science built in</h3><p>If-then plans, minimum versions of each habit and steady feedback, the methods that make change stick.</p></div>
+   <div><h3>Your physician sees it too</h3><p>Your plan is updated from what actually happened, not from memory at the next visit.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="rel" id="pillars"><img class="fig" src="img/woman-light.webp" alt="" style="right:-80px;top:-40px;width:min(60vw,720px)"><div class="w sec-pad">
+ <p class="k">The six pillars</p>
+ <h2>The six pillars of lifestyle medicine, built into one plan.</h2>
+ <div class="grid">
+  <div><b>1</b><h3>Nutrition</h3><p>Built from whole foods, in an eating pattern you will actually keep.</p></div>
+  <div><b>2</b><h3>Physical activity</h3><p>Strength and movement, programmed to your week.</p></div>
+  <div><b>3</b><h3>Restorative sleep</h3><p>Read from your wearable, adjusted as you go.</p></div>
+  <div><b>4</b><h3>Stress management</h3><p>One small skill a week, practiced daily.</p></div>
+  <div><b>5</b><h3>Social connection</h3><p>The people who help you keep going.</p></div>
+  <div><b>6</b><h3>Alcohol and nicotine</h3><p>Drinking less and quitting nicotine, without white-knuckling.</p></div>
+ </div>
+</div></section>
+
+<section class="band" id="briefs">
+ <div class="w sec-pad">
+  <div class="head2">
+   <div><p class="k">The evidence</p><h2>The evidence, on one page.</h2></div>
+   <p class="lede">Members get short, plain-language briefs on what the research says and what to do with it: the takeaway first, the steps next, and what has no good evidence behind it.</p>
+  </div>
+  <div class="row" id="brieflist">
+   <button class="bc" data-i="1" aria-label="Open brief: Make the healthy choice easy"><img src="briefs/brief1-t.webp" alt="" width="1275" height="1650" loading="eager"><span class="bl">Behavioral science for lifestyle change</span><span class="bt">Make the healthy choice easy</span></button>
+   <button class="bc" data-i="2" aria-label="Open brief: Daily habits shape your mood"><img src="briefs/brief2-t.webp" alt="" width="1275" height="1650" loading="eager"><span class="bl">Mood and mental health</span><span class="bt">Daily habits shape your mood</span></button>
+   <button class="bc" data-i="3" aria-label="Open brief: Food can support your mood"><img src="briefs/brief3-t.webp" alt="" width="1275" height="1650" loading="eager"><span class="bl">Diet and mood · small trials, mixed results</span><span class="bt">Food can support your mood</span></button>
+   <button class="bc" data-i="4" aria-label="Open brief: Many dementia risk factors can be changed"><img src="briefs/brief4-t.webp" alt="" width="1275" height="1650" loading="eager"><span class="bl">Brain health</span><span class="bt">Many dementia risk factors can be changed</span></button>
+  </div>
+  <div class="navs" data-for="brieflist"><button aria-label="Previous brief" data-d="-1">‹</button><button aria-label="Next brief" data-d="1">›</button></div>
+ </div>
+</section>
+<dialog id="dlg" aria-label="Brief"><button class="dlg-x" id="dx" aria-label="Close">×</button><img id="dimg" alt=""></dialog>
+
+<section class="rel" id="join"><img class="fig" src="img/statue-light.webp" alt="" style="left:8%;top:-40px;width:min(70vw,520px)"><div class="w sec-pad join">
+ <p class="hexis"><i>Hexis</i> is Aristotle's word for a settled character, built by practice.</p>
+ <p class="k" style="margin:0">Membership</p>
+ <h2>A small practice, by design.</h2>
+ <p class="lede">Hexis brings lifestyle medicine, coaching and behavioral science together under one physician, and keeps membership small so every plan gets a doctor's attention.</p>
+ <a class="btn" href="#join">Book an intro call</a>
+ <p class="quiet">Ask about membership on the call.</p>
+</div></section>
+
+<div class="w"><footer><span>© <span id="yr">2026</span> Hexis Health · hexishealth.co</span><span>Not for emergencies. Call 911, or call or text 988 in a mental health crisis.</span></footer></div>
+<script>{
+const d=document.getElementById('dlg'),im=document.getElementById('dimg');
+document.querySelectorAll('.bc').forEach(b=>b.addEventListener('click',()=>{im.src='briefs/brief'+b.dataset.i+'.webp';im.alt=b.querySelector('.bt').textContent;try{d.showModal()}catch(e){d.setAttribute('open','')}}));
+document.getElementById('dx').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d)d.close()});
+document.querySelectorAll('.navs').forEach(n=>{const r=document.getElementById(n.dataset.for);n.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{const c=r.children[0].getBoundingClientRect().width+20;r.scrollBy({left:c*+b.dataset.d,behavior:'smooth'})}))});
+document.getElementById('yr').textContent=new Date().getFullYear();
+}</script>
+</body>
+</html>

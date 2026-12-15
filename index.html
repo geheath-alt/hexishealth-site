@@ -33,7 +33,9 @@ nav .l{display:flex;align-items:center;gap:28px;font-size:15px}
 nav .l a:not(.btn){text-decoration:none;color:var(--sub)}nav .l a:not(.btn):hover{color:var(--ink)}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:19px;font-weight:300;white-space:nowrap}
 .short{display:none}
-@media(max-width:700px){nav .l a:not(.btn){display:none}nav .btn{min-height:40px;padding:0 16px;font-size:14px}.long{display:none}.short{display:inline}}
+.mm{display:none;position:relative}.mm summary{list-style:none;cursor:pointer;padding:10px 14px;border:1px solid var(--ln);border-radius:999px;font-size:14px;color:var(--sub)}.mm summary::-webkit-details-marker{display:none}
+.mmp{position:absolute;right:0;top:48px;z-index:5;background:#26201B;border:1px solid var(--ln);border-radius:16px;padding:8px;display:grid;min-width:180px}.mmp a{padding:12px 14px;text-decoration:none;color:var(--ink)}
+@media(max-width:700px){.mm{display:block;margin-left:auto}nav .l a:not(.btn){display:none}nav .btn{min-height:40px;padding:0 16px;font-size:14px}.long{display:none}.short{display:inline}}
 
 /* hero */
 .hband{position:relative;overflow:hidden;background:radial-gradient(90% 80% at 75% 0%,#3A2718,#221B16 55%,#1E1915)}
@@ -128,6 +130,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
 <div class="hband"><img class="hfig" src="img/aristotle-light.webp" alt="Faint classical bust of Aristotle"><div class="w">
 <nav>
  <a class="logo" href="/"><svg width="28" height="28" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 L6.7 14" stroke="#5A3A26" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M6.7 14 L6.7 34 L24 44 L41.3 34 L41.3 14 L24 4" stroke="#E98F4C" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none"/></svg>Hexis Health</a>
+ <details class="mm"><summary aria-label="Menu">Menu</summary><div class="mmp"><a href="#who">Who it's for</a><a href="#how">How it works</a><a href="#pillars">Pillars</a><a href="#app">The app</a><a href="#briefs">Evidence</a></div></details>
  <div class="l"><a href="#who">Who it's for</a><a href="#how">How it works</a><a href="#app">The app</a><a href="#briefs">Evidence</a><a class="btn" href="#join"><span class="long">Book an intro call</span><span class="short">Book a call</span></a></div>
 </nav>
 
@@ -155,12 +158,12 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
 <section class="rel band" id="who"><div class="w sec-pad">
  <div class="head2">
   <div><p class="k">Who it's for</p><h2>For people who know what to do, and want it to stick.</h2></div>
-  <p class="lede">Knowledge is rarely the problem. Time, pressure and a full calendar are. Hexis turns what you already know into a plan built for the week you actually have, and follows up on what happened.</p>
+  <p class="lede">Time, pressure and a full calendar get in the way. Hexis builds the plan around the week you have, and follows up on what happened.</p>
  </div>
  <div class="grid who3">
   <div><h3>Physicians</h3><p>You give this advice every day. Here, someone gives it back to you, and follows up.</p></div>
   <div><h3>Founders</h3><p>Long days, travel and constant pressure. A plan built around the company, not the other way round.</p></div>
-  <div><h3>Executives</h3><p>Back-to-back calendars. Habits sized to the week you actually have, with someone keeping score.</p></div>
+  <div><h3>Executives</h3><p>Back-to-back calendars. Habits sized to a packed week, with someone keeping score.</p></div>
  </div>
  <div class="burn">
   <p class="k" style="margin:0">Burnout and performance</p>
@@ -170,24 +173,36 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
 <section class="rel" id="how"><div class="w sec-pad">
  <div class="head2">
   <div><p class="k">How it works</p><h2>Medicine first, then the coaching that makes it stick.</h2></div>
-  <p class="lede">Your physician sets the priorities from your history and labs. Coaching, motivational interviewing and tools from cognitive behavioral therapy help you carry them out, and the plan is adjusted from what actually happened.</p>
+  <p class="lede">Hexis works as a loop. Your physician sets the plan from your history and labs. Coaching, motivational interviewing and CBT-informed skills from your physician help you carry it out. What you did each week comes back to your physician, who adjusts the plan with you.</p>
  </div>
  <ol class="steps">
   <li><b>1</b><h3>Intro call</h3><p>What you want to change, and whether Hexis is the right fit.</p></li>
-  <li><b>2</b><h3>Intake and labs</h3><p>A full medical history, baseline labs and a week of how you actually live.</p></li>
+  <li><b>2</b><h3>Intake and labs</h3><p>A full medical history, baseline labs and a week of how you live now.</p></li>
   <li><b>3</b><h3>Your plan</h3><p>Your physician picks where to start and sizes the first change to your real week.</p></li>
   <li><b>4</b><h3>Regular check-ins</h3><p>Coaching and problem-solving when the plan meets real life, adjusted as you go.</p></li>
   <li><b>5</b><h3>Re-test</h3><p>Labs and measures repeated every few months to see what has really changed.</p></li>
  </ol>
  <ul class="methods" aria-label="Methods we use">
-  <li>Lifestyle medicine</li><li>Health coaching</li><li>Motivational interviewing</li><li>CBT-informed skills</li><li>CBT for insomnia</li><li>Habit design</li><li>Behavioral science</li>
+  <li>Motivational interviewing</li><li>CBT-informed skills</li><li>CBT for insomnia</li><li>Habit design</li><li>Health coaching</li>
  </ul>
+</div></section>
+<section class="rel" id="pillars"><img class="fig" src="img/woman-light.webp" alt="Faint classical figure of a woman" style="right:-80px;top:-40px;width:min(60vw,720px)"><div class="w sec-pad">
+ <p class="k">The six pillars</p>
+ <h2>Six pillars. We start with the one or two that matter most for you.</h2>
+ <div class="grid">
+  <div><b>1</b><h3>Nutrition</h3><p>Built from whole foods, in an eating pattern you will keep.</p></div>
+  <div><b>2</b><h3>Physical activity</h3><p>Strength and movement, programmed to your week.</p></div>
+  <div><b>3</b><h3>Restorative sleep</h3><p>A steady sleep window, CBT for insomnia when needed, and your wearable to see what changed.</p></div>
+  <div><b>4</b><h3>Stress management</h3><p>One small skill a week, practiced daily.</p></div>
+  <div><b>5</b><h3>Social connection</h3><p>Who you train, eat and check in with, planned in, not left to chance.</p></div>
+  <div><b>6</b><h3>Alcohol and nicotine</h3><p>Drinking less and quitting nicotine, without white-knuckling.</p></div>
+ </div>
 </div></section>
 <section class="band" id="app">
  <div class="w sec-pad">
   <div class="head2">
    <div><p class="k">The Hexis app</p><h2>The app supports the work.</h2></div>
-   <p class="lede">Between visits, the Hexis app carries your plan. It opens on what to do today, and what you actually did becomes the record your physician plans from. It is part of your care, not a standalone app.</p>
+   <p class="lede">Between visits, the Hexis app carries your plan. It opens on what to do today, and what you did becomes the record your physician plans from. It is part of your care, not a standalone app.</p>
   </div>
 
   <div class="row" id="phones" aria-label="App screens">
@@ -224,7 +239,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
      </div>
      <div class="card"><div class="ct">Due next</div><div class="r"><span>Lipid panel</span><span class="mu2">in 3 weeks</span></div><div class="r"><span>Blood pressure</span><span class="mu2">this week</span></div><div class="r"><span>VO2 max, tested</span><span class="mu2">next quarter</span></div></div>
     </div></div>
-    <figcaption><b>Labs</b>Your results over time, and what's due next.<span class="sample">Sample data. iPhone only for now.</span></figcaption>
+    <figcaption><b>Labs</b>Your results over time, and what's due next.</figcaption>
    </figure>
    <figure>
     <div class="phone"><div class="scr s-mind">
@@ -236,40 +251,30 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
     <figcaption><b>Mind</b>One skill a week, practiced as a small daily rep.</figcaption>
    </figure>
   </div>
+  <p class="note" style="margin:22px 0 0;text-align:center;font-size:13px;color:var(--mu)">Illustrative screens with sample data. Some views are still in development. iPhone only for now.</p>
   <div class="navs" data-for="phones"><button aria-label="Previous screen" data-d="-1">‹</button><button aria-label="Next screen" data-d="1">›</button></div>
 
   <div class="why">
    <div><h3>One tap if it went to plan</h3><p>Most days look like the plan. Logging them should take a second, not a form.</p></div>
-   <div><h3>Reads your ring and watch</h3><p>Sleep, steps and heart data come in from Oura and Apple Health on their own.</p></div>
+   <div><h3>Built for your wearables</h3><p>Designed to bring in sleep, steps and heart data from Oura and Apple Health, so you log less.</p></div>
    <div><h3>Behavioral science built in</h3><p>If-then plans, minimum versions of each habit and steady feedback, the methods behind lasting habits.</p></div>
-   <div><h3>Your physician sees it too</h3><p>Your plan is updated from what actually happened, not from memory at the next visit.</p></div>
+   <div><h3>Your physician sees it too</h3><p>Your plan is updated from what happened, not from memory at the next visit.</p></div>
   </div>
  </div>
 </section>
 
-<section class="rel" id="pillars"><img class="fig" src="img/woman-light.webp" alt="Faint classical figure of a woman" style="right:-80px;top:-40px;width:min(60vw,720px)"><div class="w sec-pad">
- <p class="k">The six pillars</p>
- <h2>Six pillars. We start with the one or two that matter most for you.</h2>
- <div class="grid">
-  <div><b>1</b><h3>Nutrition</h3><p>Built from whole foods, in an eating pattern you will actually keep.</p></div>
-  <div><b>2</b><h3>Physical activity</h3><p>Strength and movement, programmed to your week.</p></div>
-  <div><b>3</b><h3>Restorative sleep</h3><p>A steady sleep window, CBT for insomnia when needed, and your wearable to see what changed.</p></div>
-  <div><b>4</b><h3>Stress management</h3><p>One small skill a week, practiced daily.</p></div>
-  <div><b>5</b><h3>Social connection</h3><p>Who you train, eat and check in with, planned in, not left to chance.</p></div>
-  <div><b>6</b><h3>Alcohol and nicotine</h3><p>Drinking less and quitting nicotine, without white-knuckling.</p></div>
- </div>
-</div></section>
+
 
 <section class="band" id="briefs">
  <div class="w sec-pad">
   <div class="head2">
-   <div><p class="k">The evidence</p><h2>The evidence, on one page.</h2></div>
+   <div><p class="k">Sample briefs</p><h2>The evidence, on one page.</h2></div>
    <p class="lede">Members get short, plain-language briefs on what the research says and what to do with it: the takeaway first, the steps next, and what has no good evidence behind it.</p>
   </div>
   <div class="row" id="brieflist">
    <button class="bc" data-i="1" aria-label="Open brief: Make the healthy choice easy"><img src="briefs/brief1-t.webp" alt="Page preview of the brief" width="1275" height="1650" loading="eager"><span class="bl">Behavioral science for lifestyle change</span><span class="bt">Make the healthy choice easy</span></button>
    <button class="bc" data-i="2" aria-label="Open brief: Daily habits shape your mood"><img src="briefs/brief2-t.webp" alt="Page preview of the brief" width="1275" height="1650" loading="eager"><span class="bl">Mood and mental health</span><span class="bt">Daily habits shape your mood</span></button>
-   <button class="bc" data-i="3" aria-label="Open brief: Food can support your mood"><img src="briefs/brief3-t.webp" alt="Page preview of the brief" width="1275" height="1650" loading="eager"><span class="bl">Diet and mood · small trials, mixed results</span><span class="bt">Food can support your mood</span></button>
+   <button class="bc" data-i="3" aria-label="Open brief: Food may support your mood"><img src="briefs/brief3-t.webp" alt="Page preview of the brief" width="1275" height="1650" loading="eager"><span class="bl">Diet and mood · small trials, mixed results</span><span class="bt">Food may support your mood</span></button>
    <button class="bc" data-i="4" aria-label="Open brief: Many dementia risk factors can be changed"><img src="briefs/brief4-t.webp" alt="Page preview of the brief" width="1275" height="1650" loading="eager"><span class="bl">Brain health</span><span class="bt">Many dementia risk factors can be changed</span></button>
   </div>
   <div class="navs" data-for="brieflist"><button aria-label="Previous brief" data-d="-1">‹</button><button aria-label="Next brief" data-d="1">›</button></div>
@@ -292,6 +297,7 @@ document.querySelectorAll('.bc').forEach(b=>b.addEventListener('click',()=>{im.s
 document.getElementById('dx').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d)d.close()});
 document.querySelectorAll('.navs').forEach(n=>{const r=document.getElementById(n.dataset.for);n.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{const c=r.children[0].getBoundingClientRect().width+20;r.scrollBy({left:c*+b.dataset.d,behavior:'smooth'})}))});
 document.getElementById('yr').textContent=new Date().getFullYear();
+document.querySelectorAll('.mmp a').forEach(x=>x.addEventListener('click',()=>{x.closest('details').open=false}));
 }</script>
 </body>
 </html>

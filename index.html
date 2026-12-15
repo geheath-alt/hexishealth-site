@@ -155,6 +155,18 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
 .apply textarea{min-height:88px;resize:vertical}
 .apply .btn[disabled]{opacity:.55;cursor:not-allowed}
 .apply .quiet{margin:0}
+.circles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:8px}
+.circles div{border-top:1px solid var(--ln);padding-top:24px}
+.circles i{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1.5px solid #C2622A;color:#C2622A;font:400 22px/1 'Instrument Serif',Georgia,serif;font-style:normal;margin-bottom:14px}
+.circles div:nth-child(1) i{background:#C2622A;color:#fff}
+.circles p{margin:0;color:var(--sub)}
+.circles .when{display:block;margin-top:10px;font-size:14px;color:var(--mu)}
+@media(max-width:1000px){.circles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.circles{grid-template-columns:1fr}}
+.evid{margin-top:48px;padding:28px 32px;border-radius:22px;background:#EFE7DC;color:var(--sub);font-size:16px;line-height:1.6;max-width:900px}
+.evid b{color:var(--ink)}.evid a{color:var(--sub)}
+.pf{margin:0 0 8px;font-weight:500;color:var(--ink)}
+.trk{display:block;margin-top:10px;font-size:14px;color:var(--mu)}
 @media(prefers-reduced-motion:reduce){.bc img{transition:none}.row{scroll-behavior:auto}}
 </style>
 </head>
@@ -163,8 +175,8 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
 <div class="hband"><img class="hfig" src="img/david.webp" alt="Faint marble head of Michelangelo's David"><div class="w">
 <nav>
  <a class="logo" href="/"><svg width="28" height="28" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 L6.7 14" stroke="#E5C9B4" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M6.7 14 L6.7 34 L24 44 L41.3 34 L41.3 14 L24 4" stroke="#C2622A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none"/></svg>Hexis Health</a>
- <details class="mm"><summary aria-label="Menu">Menu</summary><div class="mmp"><a href="#who">Who it's for</a><a href="#how">How it works</a><a href="#pillars">The body</a><a href="#physician">Your physician</a><a href="#app">The app</a><a href="#join">Membership</a></div></details>
- <div class="l"><a href="#who">Who it's for</a><a href="#how">How it works</a><a href="#pillars">The body</a><a href="#physician">Your physician</a><a href="#app">The app</a><a href="#join">Membership</a><a class="btn" href="#apply"><span class="long">Apply for membership</span><span class="short">Apply</span></a></div>
+ <details class="mm"><summary aria-label="Menu">Menu</summary><div class="mmp"><a href="#who">Who it's for</a><a href="#how">How it works</a><a href="#circles">Accountability</a><a href="#pillars">The body</a><a href="#physician">Your physician</a><a href="#app">The app</a><a href="#join">Membership</a></div></details>
+ <div class="l"><a href="#who">Who it's for</a><a href="#how">How it works</a><a href="#circles">Accountability</a><a href="#pillars">The body</a><a href="#physician">Physician</a><a href="#app">The app</a><a href="#join">Membership</a><a class="btn" href="#apply"><span class="long">Apply for membership</span><span class="short">Apply</span></a></div>
 </nav>
 
 <section class="hero">
@@ -225,20 +237,33 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
   <li>Motivational interviewing</li><li>CBT-informed skills</li><li>CBT for insomnia</li><li>Habit design</li><li>Health coaching</li>
  </ul>
 </div></section>
-<section class="rel band" id="pillars"><img class="fig" src="img/victory.webp" alt="Faint marble figure of the Winged Victory of Samothrace" style="right:-40px;top:-20px;width:min(46vw,560px);opacity:.1;-webkit-mask-image:none;mask-image:none"><div class="w sec-pad">
+<section class="rel band" id="circles"><div class="w sec-pad">
+ <div class="head2">
+  <div><p class="k">Accountability you choose</p><h2>The plan holds better when someone notices.</h2></div>
+  <p class="lede">Habits stick when progress is written down and someone you respect sees it. At Hexis that starts with your physician, who sees your week. You can add the people who already matter to your health and, when you're ready, a small group at the same stage of life, led by your physician.</p>
+ </div>
+ <div class="circles">
+  <div><i>1</i><h3>You</h3><p>The daily plan and a one-tap log. Private by default.</p></div>
+  <div><i>2</i><h3>Your physician</h3><p>Sees your week, writes back every week, and adjusts the plan with you.</p></div>
+  <div><i>3</i><h3>Your circle</h3><p>Up to three people you invite: a partner, a trainer, a co-founder. They see only what you choose, never your labs.</p></div>
+  <div><i>4</i><h3>Your group</h3><p>Six to eight people at the same stage of life, monthly, led by your physician, and confidential.<span class="when">By invitation, after your first 90 days.</span></p></div>
+ </div>
+ <p class="evid"><b>Why it works.</b> Across 138 studies, people who tracked their progress reached their goals more often, and more so when progress was written down or shared (<a href="https://www.apa.org/news/press/releases/2015/10/progress-goals" target="_blank" rel="noopener">Harkin et al., 2016</a>). In one trial, 66% of people who joined with friends and practiced supporting each other kept all their weight off at ten months, against 24% of those who joined alone (<a href="https://experts.umn.edu/en/publications/benefits-of-recruiting-participants-with-friends-and-increasing-s/" target="_blank" rel="noopener">Wing and Jeffery, 1999</a>). Nothing you share reaches an employer, investor or anyone you haven't chosen.</p>
+</div></section>
+<section class="rel" id="pillars"><img class="fig" src="img/victory.webp" alt="Faint marble figure of the Winged Victory of Samothrace" style="right:-40px;top:-20px;width:min(46vw,560px);opacity:.1;-webkit-mask-image:none;mask-image:none"><div class="w sec-pad">
  <p class="k">The six pillars</p>
  <h2 style="max-width:16ch">Build the body you will live in for the next fifty years.</h2>
- <p class="lede" style="margin-top:20px">Six pillars of lifestyle medicine. We start with the one or two that matter most for you.</p>
+ <p class="lede" style="margin-top:20px">Six pillars of lifestyle medicine. We start with the one or two that matter most for you, and track what changes.</p>
  <div class="grid">
-  <div><b>1</b><h3>Nutrition</h3><p>Built from whole foods, in an eating pattern you will keep.</p></div>
-  <div><b>2</b><h3>Strength and movement</h3><p>Strength first, programmed to your week. After 40 it matters more, for women as much as men.</p></div>
-  <div><b>3</b><h3>Restorative sleep</h3><p>A steady sleep window, CBT for insomnia when needed, and your wearable to see what changed.</p></div>
-  <div><b>4</b><h3>Stress management</h3><p>One skill a week, practiced daily.</p></div>
-  <div><b>5</b><h3>Social connection</h3><p>Who you train, eat and check in with, planned in, not left to chance.</p></div>
-  <div><b>6</b><h3>Alcohol and nicotine</h3><p>Drinking less and quitting nicotine, without white-knuckling.</p></div>
+  <div><b>1</b><h3>Nutrition</h3><p class="pf">Steadier energy through the afternoon.</p><p>Built from whole foods, in an eating pattern you will keep.</p><span class="trk">We track: ApoB, A1c and waist; protein and vegetables.</span></div>
+  <div><b>2</b><h3>Strength and movement</h3><p class="pf">Stronger, and it shows on your main lifts.</p><p>Strength first, programmed to your week. After 40 it matters more, for women as much as men.</p><span class="trk">We track: main lifts, VO2 max, body composition.</span></div>
+  <div><b>3</b><h3>Restorative sleep</h3><p class="pf">Sleep through the night, and think clearly the next day.</p><p>A steady sleep window, CBT for insomnia when needed, and your wearable to see what changed.</p><span class="trk">We track: sleep timing and efficiency from your ring.</span></div>
+  <div><b>4</b><h3>Stress management</h3><p class="pf">Steadier under pressure.</p><p>One skill a week, practiced daily, using CBT-informed tools.</p><span class="trk">We track: short burnout and stress check-ins, HRV trend.</span></div>
+  <div><b>5</b><h3>Social connection</h3><p class="pf">People who notice, and keep you on plan.</p><p>Your circle and your group, chosen by you and planned in, not left to chance.</p><span class="trk">We track: check-ins kept, sessions attended.</span></div>
+  <div><b>6</b><h3>Alcohol and nicotine</h3><p class="pf">Better sleep on the nights you drink less.</p><p>Drinking less and quitting nicotine, without white-knuckling.</p><span class="trk">We track: drinks per week, and sleep on the nights you drink.</span></div>
  </div>
 </div></section>
-<section class="rel" id="physician"><div class="w sec-pad">
+<section class="rel band" id="physician"><div class="w sec-pad">
  <p class="k">Your physician</p>
  <h2>One physician, for every plan.</h2>
  <div class="doc">
@@ -250,7 +275,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
  </div>
 </div></section>
 
-<section class="rel band" id="app">
+<section class="rel" id="app">
  <div class="w sec-pad">
   <div class="head2">
    <div><p class="k">Included with every membership</p><h2>Your physician sees what you did, not what you remember.</h2></div>
@@ -317,7 +342,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
 
 
 
-<section id="briefs">
+<section class="band" id="briefs">
  <div class="w sec-pad">
   <div class="head2">
    <div><p class="k">Sample briefs</p><h2>The evidence, on one page.</h2></div>
@@ -334,7 +359,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
 </section>
 <dialog id="dlg" aria-label="Brief"><button class="dlg-x" id="dx" aria-label="Close">×</button><img id="dimg" alt="Hexis brief, full page"></dialog>
 
-<section class="rel band" id="join"><div class="w sec-pad join">
+<section class="rel" id="join"><div class="w sec-pad join">
  <p class="k" style="margin:0">Membership</p>
  <h2>Membership is limited, by design.</h2>
  <p class="lede">Every plan gets a physician's attention, so the practice stays small.</p>
@@ -348,6 +373,8 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
     <li>A note from your physician on your week, every week</li>
     <li>Labs at the start and twice a year after</li>
     <li>Replies within one business day</li>
+    <li>Invite up to three people into your circle</li>
+    <li>A seat in a small physician-led group, after your first 90 days</li>
     <li>The Hexis app and evidence briefs, included</li>
    </ul>
   </div>

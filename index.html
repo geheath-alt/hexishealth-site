@@ -204,14 +204,15 @@ body::after{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;bac
 
 /* hero: Sun Disc. Flat copper sun, warm-toned David in front, bust running off the floor */
 .hband{background:linear-gradient(180deg,#F3ECE2,#E9DDCD)}
-.hart{position:absolute;z-index:0;pointer-events:none;right:max(1vw,calc((100vw - 1160px)/2 - 150px));bottom:0;width:min(48vw,680px);aspect-ratio:1/.9;overflow:hidden}
-.hart img{position:absolute;left:0;top:0;width:100%;height:auto}
-.hart .sun{position:absolute;left:16%;top:3%;width:76%;aspect-ratio:1;border-radius:50%;background:linear-gradient(180deg,var(--sunA),var(--sunB))}
+.hart{position:absolute;z-index:0;pointer-events:none;right:max(1vw,calc((100vw - 1160px)/2 - 120px));bottom:0;width:min(46vw,660px);aspect-ratio:1160/960;overflow:hidden}
+.hart img{position:absolute;left:0;top:0;width:100%;height:100%}
+.hart .sun{position:absolute;left:1.7%;top:2.1%;width:96.6%;aspect-ratio:1;border-radius:50%;background:linear-gradient(180deg,var(--sunA),var(--sunB))}
 .hero{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);padding-block:48px 96px}
 .hero>div:first-child{position:relative;z-index:1}
 .hero h1{font-size:clamp(52px,7vw,100px);line-height:.94;max-width:9ch}
 .hx img{filter:grayscale(1) sepia(.35)}
 @media(min-width:1100px){.hero .k{white-space:nowrap}}
+@media(min-width:861px) and (max-height:780px){.hero{min-height:0;padding-block:16px 36px}.hero h1{font-size:clamp(44px,5vw,76px);max-width:none;margin-bottom:20px}.hero .k{margin-bottom:12px}.lede{margin-bottom:22px}.hx{margin:-6px 0 20px}.hart{width:min(40vw,calc((100vh - 110px)*1.208))}}
 @media(max-width:860px){.hband{display:flex;flex-direction:column}.hero{grid-template-columns:1fr;padding-block:24px 8px}.hart{position:relative;order:2;right:auto;width:min(96%,460px);margin:16px auto 0}}
 
 /* ink band: Halftone. Copper dots rising from the floor */
@@ -229,13 +230,12 @@ body::after{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;bac
 .steps b,.grid b{font-size:52px;line-height:.9;margin-bottom:16px}
 .steps li,.grid div{border-top:1.5px solid #CDBBA5}
 
-/* pillars: Editorial Block. Ink block, Victory breaking out of it, copper bar */
-.phead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:48px;align-items:end}
-.edit{margin:0;position:relative;justify-self:end;width:min(100%,300px);padding-top:56px}
-.edit .blk{background:var(--inkb);aspect-ratio:3/3.9;border-radius:3px 3px 0 0}
-.edit img{position:absolute;bottom:10px;left:-29%;height:calc(100% - 10px);width:auto}
-.edit .bar2{display:block;height:10px;background:#C2622A}
-@media(max-width:860px){.phead{grid-template-columns:1fr}.edit{justify-self:start;width:230px;margin-left:70px}}
+/* pillars: dot-print Victory on a copper bar */
+.phead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:48px;align-items:end}
+.edit{margin:0;justify-self:end;width:min(100%,280px)}
+.edit img{display:block;width:100%;height:auto}
+.edit .bar2{display:block;height:8px;background:#C2622A}
+@media(max-width:860px){.phead{grid-template-columns:1fr}.edit{justify-self:start;width:200px}}
 
 /* physician: flat copper mark */
 .doc .mark{background:#C2622A;clip-path:none;border-radius:50%;width:104px;height:104px}
@@ -260,7 +260,7 @@ body::after{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;bac
 </head>
 <body>
 
-<div class="hband"><div class="hart"><i class="sun"></i><img src="img/david-duo.webp" alt="Michelangelo's David in front of a copper sun" width="1200" height="1200"></div><div class="w">
+<div class="hband"><div class="hart"><i class="sun"></i><img src="img/david-sun.webp" alt="Michelangelo's David in front of a copper sun" width="1160" height="960"></div><div class="w">
 <nav>
  <a class="logo" href="/"><svg width="28" height="28" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 L6.7 14" stroke="#E5C9B4" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M6.7 14 L6.7 34 L24 44 L41.3 34 L41.3 14 L24 4" stroke="#C2622A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none"/></svg>Hexis Health</a>
  <details class="mm"><summary aria-label="Menu">Menu</summary><div class="mmp"><a href="#who">Who it's for</a><a href="#how">How it works</a><a href="#circles">Accountability</a><a href="#pillars">The body</a><a href="#physician">Your physician</a><a href="#app">The app</a><a href="#join">Membership</a></div></details>
@@ -355,7 +355,7 @@ body::after{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;bac
  <p class="k">The six pillars</p>
  <h2 style="max-width:16ch">Build the body you will live in for the next fifty years.</h2>
  <p class="lede" style="margin-top:20px">Six pillars of lifestyle medicine. We start with the one or two that matter most for you, and track what changes.</p>
- </div><figure class="edit"><div class="blk"></div><i class="bar2"></i><img src="img/victory-duo.webp" alt="The Winged Victory of Samothrace" width="787" height="1119" loading="lazy"></figure></div>
+ </div><figure class="edit"><img src="img/victory-dots.webp" alt="Dot print of the Winged Victory of Samothrace" width="787" height="1119" loading="lazy"><i class="bar2"></i></figure></div>
  <div class="grid">
   <div><b>1</b><h3>Nutrition</h3><p class="pf">Steadier energy through the afternoon.</p><p>Built from whole foods, in an eating pattern you will keep.</p><span class="trk">We track: ApoB, A1c and waist; protein and vegetables.</span></div>
   <div><b>2</b><h3>Strength and movement</h3><p class="pf">Stronger, and it shows on your main lifts.</p><p>Strength first, programmed to your week. After 40 it matters more, for women as much as men.</p><span class="trk">We track: main lifts, VO2 max, body composition.</span></div>

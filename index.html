@@ -6,7 +6,7 @@
 <title>Hexis Health · Health is a habit you build</title>
 <meta name="description" content="Physician-led lifestyle medicine for founders, executives and physicians. A physician who sets the plan, coaching built on behavioral science, and someone checking the work every week.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#F6F1EA">
+<meta name="theme-color" content="#F2EADF">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -122,7 +122,7 @@ dialog::backdrop{background:rgba(26,20,16,.7)}dialog img{display:block;width:100
 .join .hexis-top{margin:-18px 0 32px;font:italic 400 19px/1.4 'Instrument Serif',Georgia,serif;color:var(--mu);max-width:460px}
 .lede{max-width:560px}
 .quiet{font-size:14px;color:var(--mu);margin:0}
-footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:28px 40px;font-size:14px;color:var(--mu);border-top:1px solid var(--ln)}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:28px 40px;font-size:14px;color:var(--mu)}
 
 /* refresh: hexis line, outside band, not-for-you, physician, tiers, apply */
 .hx{display:flex;align-items:center;gap:14px;margin:-12px 0 32px;max-width:480px}
@@ -193,11 +193,74 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
 .tier.top>*{position:relative;z-index:1}
 .doc .mark{--dc:rgba(194,98,42,.35);background:var(--hexdots),#EFE7DC;border-radius:0;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);width:104px;height:120px}
 .doc .mark svg{background:#EFE7DC;border-radius:50%;padding:10px;width:64px;height:64px}
+
+/* v19: wallpaper language. Bone ground, one flat copper sun, warm duotone sculpture, ink blocks, copper halftone, light grain */
+:root{--bg:#F2EADF;--wh:#FBF7F1;--ln:#DDCFBD;--band:#EAE0D2;--sunA:#DE9366;--sunB:#AE5128;--inkb:#1A1410}
+body{background:var(--bg)}
+body::after{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;background:url(img/grain.png) 0 0/200px 200px;opacity:.055;mix-blend-mode:multiply}
+.band{background:var(--band);border-block:0}
+.mmp,.tier,.apply,.doc,.navs button{background:var(--wh)}
+.methods li{background:transparent;border-color:#D2C1AC}
+
+/* hero: Sun Disc. Flat copper sun, warm-toned David in front, bust running off the floor */
+.hband{background:linear-gradient(180deg,#F3ECE2,#E9DDCD)}
+.hart{position:absolute;z-index:0;pointer-events:none;right:max(1vw,calc((100vw - 1160px)/2 - 150px));bottom:0;width:min(48vw,680px);aspect-ratio:1/.9;overflow:hidden}
+.hart img{position:absolute;left:0;top:0;width:100%;height:auto}
+.hart .sun{position:absolute;left:16%;top:3%;width:76%;aspect-ratio:1;border-radius:50%;background:linear-gradient(180deg,var(--sunA),var(--sunB))}
+.hero{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);padding-block:48px 96px}
+.hero>div:first-child{position:relative;z-index:1}
+.hero h1{font-size:clamp(52px,7vw,100px);line-height:.94;max-width:9ch}
+.hx img{filter:grayscale(1) sepia(.35)}
+@media(min-width:1100px){.hero .k{white-space:nowrap}}
+@media(max-width:860px){.hband{display:flex;flex-direction:column}.hero{grid-template-columns:1fr;padding-block:24px 8px}.hart{position:relative;order:2;right:auto;width:min(96%,460px);margin:16px auto 0}}
+
+/* ink band: Halftone. Copper dots rising from the floor */
+.out{background:var(--inkb)}
+.out::after{inset:auto 0 0 0;height:190px;background:url(img/rise.webp) 50% 100%/800px 170px repeat-x;-webkit-mask-image:none;mask-image:none}
+.out>.w{padding-bottom:230px}
+.out h2{font-size:clamp(42px,5.4vw,68px)}
+@media(max-width:700px){.out::after{height:120px;background-size:520px 110px}.out>.w{padding-bottom:160px}}
+
+/* burnout panel: flat copper block */
+.burn{background:#B5562A;color:#FBF0E4}
+.burn .k{color:rgba(251,240,228,.8)}
+
+/* step and pillar numerals: larger */
+.steps b,.grid b{font-size:52px;line-height:.9;margin-bottom:16px}
+.steps li,.grid div{border-top:1.5px solid #CDBBA5}
+
+/* pillars: Editorial Block. Ink block, Victory breaking out of it, copper bar */
+.phead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:48px;align-items:end}
+.edit{margin:0;position:relative;justify-self:end;width:min(100%,300px);padding-top:56px}
+.edit .blk{background:var(--inkb);aspect-ratio:3/3.9;border-radius:3px 3px 0 0}
+.edit img{position:absolute;bottom:10px;left:-29%;height:calc(100% - 10px);width:auto}
+.edit .bar2{display:block;height:10px;background:#C2622A}
+@media(max-width:860px){.phead{grid-template-columns:1fr}.edit{justify-self:start;width:230px;margin-left:70px}}
+
+/* physician: flat copper mark */
+.doc .mark{background:#C2622A;clip-path:none;border-radius:50%;width:104px;height:104px}
+.doc .mark svg{background:none;padding:0;width:48px;height:48px}
+
+/* app */
+.s-body .r:has(.pill2){flex-wrap:wrap;row-gap:6px}
+
+/* membership: Executive as an ink card */
+.tier.top{background:var(--inkb);color:#F4EEE6;border-color:var(--inkb)}
+.tier.top::after{display:none}
+.tier.top ul{color:rgba(244,238,230,.82)}.tier.top .price span{color:rgba(244,238,230,.6)}.tier.top .price{color:#E9A06F}
+
+/* closing ink block: Halo. Sun with a ring of dots rising from the floor */
+.coda{--sw:min(100vw,900px);position:relative;overflow:hidden;background:var(--inkb);color:#F4EEE6;margin:40px max(1.2vw,8px) 0;border-radius:36px;text-align:center}
+.coda>.w{position:relative;z-index:1;padding-top:112px;padding-bottom:calc(var(--sw)*.46)}
+.csun{position:absolute;left:50%;bottom:calc(var(--sw)*-.6);width:var(--sw);transform:translateX(-50%);pointer-events:none;z-index:0}
+.cline{margin:0 auto 32px;font:400 clamp(44px,6vw,84px)/.98 'Instrument Serif',Georgia,serif;max-width:12ch}
+.coda .btn{background:#F4EEE6;color:#1A1410}.coda .btn:hover{background:#fff}
+@media(max-width:700px){.coda{border-radius:24px;--sw:130vw}.coda>.w{padding-top:72px;padding-bottom:calc(var(--sw)*.48)}}
 </style>
 </head>
 <body>
 
-<div class="hband"><img class="hfig" src="img/david-dots.webp" alt="Halftone dot print of Michelangelo's David"><div class="w">
+<div class="hband"><div class="hart"><i class="sun"></i><img src="img/david-duo.webp" alt="Michelangelo's David in front of a copper sun" width="1200" height="1200"></div><div class="w">
 <nav>
  <a class="logo" href="/"><svg width="28" height="28" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 L6.7 14" stroke="#E5C9B4" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M6.7 14 L6.7 34 L24 44 L41.3 34 L41.3 14 L24 4" stroke="#C2622A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none"/></svg>Hexis Health</a>
  <details class="mm"><summary aria-label="Menu">Menu</summary><div class="mmp"><a href="#who">Who it's for</a><a href="#how">How it works</a><a href="#circles">Accountability</a><a href="#pillars">The body</a><a href="#physician">Your physician</a><a href="#app">The app</a><a href="#join">Membership</a></div></details>
@@ -212,13 +275,6 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
   <div class="hx"><img src="img/aristotle.webp" alt="" aria-hidden="true"><p><i>Hexis</i> is Aristotle's word for a settled character, built by practice.</p></div>
   <a class="btn" href="#apply">Apply for membership</a>
   <p class="under">Two minutes. Reviewed personally by your physician. A reply within two business days.</p>
- </div>
- <div class="hphone" aria-hidden="true">
-  <div class="phone"><div class="scr s-today">
-   <div class="d">Thursday · Day 38</div><div class="h">Today</div>
-   <div class="card"><div class="ct">From your physician</div><div class="sm">Sleep held at seven hours four nights running. Keep lights out at 10:45; we add a second strength day next week.</div></div>
-   <div class="card"><div class="ct">Do</div><div class="t done"><i></i>Breakfast as planned</div><div class="t done"><i></i>Strength · lower body</div><div class="t"><i></i>Walk 10 min after dinner</div><div class="t"><i></i>Lights out 10:45</div></div>
-  </div></div>
  </div>
 </section>
 </div></div>
@@ -294,10 +350,12 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
  </div>
  <p class="evid"><b>Why it works.</b> Across <span class="n">138</span> studies, people who tracked their progress reached their goals more often, and more so when progress was written down or shared (<a href="https://www.apa.org/news/press/releases/2015/10/progress-goals" target="_blank" rel="noopener">Harkin et al., 2016</a>). In one trial, <span class="n">66%</span> of people who joined with friends and practiced supporting each other kept all their weight off at ten months, against <span class="n">24%</span> of those who joined alone (<a href="https://experts.umn.edu/en/publications/benefits-of-recruiting-participants-with-friends-and-increasing-s/" target="_blank" rel="noopener">Wing and Jeffery, 1999</a>). Nothing you share reaches an employer, investor or anyone you haven't chosen.</p>
 </div></section>
-<section class="rel" id="pillars"><img class="fig" src="img/victory-dots.webp" alt="Halftone dot print of the Winged Victory of Samothrace" style="right:-30px;top:16px;width:min(28vw,360px);opacity:.3;filter:none;-webkit-mask-image:linear-gradient(180deg,#000 45%,transparent 78%);mask-image:linear-gradient(180deg,#000 45%,transparent 78%)"><div class="w sec-pad">
+<section class="rel" id="pillars"><div class="w sec-pad">
+ <div class="phead"><div>
  <p class="k">The six pillars</p>
  <h2 style="max-width:16ch">Build the body you will live in for the next fifty years.</h2>
  <p class="lede" style="margin-top:20px">Six pillars of lifestyle medicine. We start with the one or two that matter most for you, and track what changes.</p>
+ </div><figure class="edit"><div class="blk"></div><i class="bar2"></i><img src="img/victory-duo.webp" alt="The Winged Victory of Samothrace" width="787" height="1119" loading="lazy"></figure></div>
  <div class="grid">
   <div><b>1</b><h3>Nutrition</h3><p class="pf">Steadier energy through the afternoon.</p><p>Built from whole foods, in an eating pattern you will keep.</p><span class="trk">We track: ApoB, A1c and waist; protein and vegetables.</span></div>
   <div><b>2</b><h3>Strength and movement</h3><p class="pf">Stronger, and it shows on your main lifts.</p><p>Strength first, programmed to your week. After 40 it matters more, for women as much as men.</p><span class="trk">We track: main lifts, VO2 max, body composition.</span></div>
@@ -311,7 +369,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
  <p class="k">Your physician</p>
  <h2>One physician, for every plan.</h2>
  <div class="doc">
-  <div class="mark" aria-hidden="true"><svg width="44" height="44" viewBox="0 0 48 48"><path d="M24 4 L6.7 14" stroke="#E5C9B4" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M6.7 14 L6.7 34 L24 44 L41.3 34 L41.3 14 L24 4" stroke="#C2622A" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none"/></svg></div>
+  <div class="mark" aria-hidden="true"><svg width="48" height="48" viewBox="0 0 48 48"><path d="M24 4 L6.7 14" stroke="#F1E9DD" stroke-opacity=".5" stroke-width="3.5" stroke-linecap="round" fill="none"/><path d="M6.7 14 L6.7 34 L24 44 L41.3 34 L41.3 14 L24 4" stroke="#FBF5EC" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/></svg></div>
   <div>
    <p>Hexis is led by a US physician (MD) with a background in heart and metabolic health, who has spent years in high-pressure medicine and works alongside founders and executives every day. The practice exists because the people who know the most about health, physicians included, still struggle to act on it. Every plan is written, reviewed and adjusted by the same physician, using lifestyle medicine and behavioral science, with the evidence graded honestly.</p>
    <p class="cred">MD · Lifestyle medicine and behavioral science</p>
@@ -452,6 +510,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
  </form>
 </div></section>
 
+<div class="coda"><img class="csun" src="img/sun.webp" alt="" aria-hidden="true" loading="lazy"><div class="w"><p class="cline">Health is a habit you build.</p><a class="btn" href="#apply">Apply for membership</a></div></div>
 <div class="w"><footer><span>© <span id="yr">2026</span> Hexis Health · hexishealth.co</span><span>Not for emergencies. Call 911, or call or text 988 in a mental health crisis.</span></footer></div>
 <script>{
 const d=document.getElementById('dlg'),im=document.getElementById('dimg');
